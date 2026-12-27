@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkGuard — Privacy Policy</title>
+  <meta name="description" content="LinkGuard official privacy policy. On-device threat analysis with zero cloud scan telemetry.">
+  <style>
+    :root {
+      --bg: #070d17;
+      --card-bg: #0d1726;
+      --border: #1a2a40;
+      --cyan: #00e5ff;
+      --sky: #38bdf8;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 229, 255, 0.12);
+      color: var(--cyan);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--sky);
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+    h3 {
+      font-size: 16px;
+      color: #fff;
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+    p { margin-bottom: 14px; font-size: 14.5px; }
+    ul { margin-left: 20px; margin-bottom: 16px; font-size: 14.5px; }
+    li { margin-bottom: 8px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px 0;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(0, 229, 255, 0.08);
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .callout {
+      background: rgba(16, 185, 129, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(255,255,255,0.06);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">GMK STUDIOS &bull; OFFICIAL PRIVACY POLICY</div>
+    <h1>LinkGuard Privacy Policy</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> October 20, 2026 &bull;
+      <strong>Last Updated:</strong> December 24, 2026 &bull;
+      <strong>Developer / Publisher:</strong> GMK Studios &bull;
+      <strong>Application:</strong> LinkGuard v1.2.2+5020 (Android) &bull;
+      <strong>Hosted Policy URL:</strong> <a href="https://gmkstudiosdev.github.io/linkguard/privacy">https://gmkstudiosdev.github.io/linkguard/privacy</a>
+    </div>
+
+    <div class="callout">
+      <strong>Core Commitment:</strong> At <strong>GMK Studios</strong>, we believe that cybersecurity tools should protect your digital safety without compromising your privacy. LinkGuard was engineered with an <strong>on-device, zero-telemetry</strong> architecture. This Privacy Policy explains what information LinkGuard handles, how it is processed on your device, and our commitments regarding your personal data.
+    </div>
+
+    <h2>1. Summary of Core Principles</h2>
+    <ul>
+      <li><strong>Zero Cloud Scan Telemetry:</strong> The links and URLs you tap are inspected locally on your device by LinkGuard's APEX Threat Brain. We do <strong>not</strong> transmit your URLs or browsing activity to our servers or third-party intelligence databases.</li>
+      <li><strong>Static Analysis &amp; Shortener Unmasking Transparency:</strong> Most static threat analysis runs locally on-device without sending any network requests. For <strong>known URL shorteners</strong>, LinkGuard performs a bounded (<code>0.8s</code> timeout), IP-pinned, SSRF-screened pre-flight redirect check directly to the shortener so hidden destinations are evaluated before opening. No scan data is ever sent to GMK Studios.</li>
+      <li><strong>Optional Signed Threat Feed Sync (Pull-Only):</strong> If enabled (Settings &rarr; Advanced Security &amp; Tools &rarr; Offline Threat Signatures), LinkGuard performs a daily pull-only HTTPS <code>GET</code> to GitHub Pages (<code>https://gmkstudiosdev.github.io/linkguard/threat_feed.signed.json</code>) to retrieve an Ed25519-signed static threat feed with zero query parameters, zero cookies, and zero user URLs sent.</li>
+      <li><strong>Dynamic Scanning Transparency:</strong> If you explicitly choose to run an optional Dynamic Deep Scan, a network request is made directly from your device to the destination server to observe its behavior. The destination server will observe your device's IP address and standard HTTP headers, but no data is sent to GMK Studios.</li>
+      <li><strong>Zero Account Registration:</strong> LinkGuard requires no login, no email address, no phone number, and no user profile.</li>
+      <li><strong>No Third-Party Advertising or Tracking:</strong> LinkGuard contains no advertising SDKs, no behavioral tracking frameworks, and no marketing trackers.</li>
+      <li><strong>Cloud Backup &amp; Device-Transfer Exclusion:</strong> LinkGuard explicitly instructs Android Auto Backup and <code>&lt;device-transfer&gt;</code> to exclude your local scan history and Quarantine WebView directories, ensuring your scanned URLs are never synced to cloud drive backups or device-to-device transfers.</li>
+    </ul>
+
+    <h2>2. Information Handled by LinkGuard</h2>
+
+    <h3>A. Hyperlink URLs</h3>
+    <ul>
+      <li><strong>Purpose:</strong> When you tap a link in messaging apps, emails, or social media, or when you scan a QR code, LinkGuard receives the destination URL to perform security and threat analysis.</li>
+      <li><strong>Static Analysis &amp; Pre-Flight Unmasking:</strong> Local heuristics, structural entropy checks, homoglyph decloakers, and policy-verified domain identity execute on-device. When a link uses a <strong>known URL shortener</strong>, LinkGuard may send a direct, bounded (<code>0.8s</code>), IP-pinned, SSRF-screened redirect lookup to that shortener to unmask the final destination before evaluation.</li>
+      <li><strong>Local Encrypted Storage:</strong> Recent scan history and security-posture flags are encrypted at rest with <strong>Android Keystore-backed AES-256-GCM</strong> (using hardware StrongBox or TEE where supported and verified on the device via <code>KeyInfo</code>).</li>
+      <li><strong>Protected Quarantine Boundary:</strong> Quarantine runs in a separate same-UID Android process (<code>:quarantine</code>) with a separate WebView data directory, zero third-party cookies, disabled file/content/hardware access, and direct IP-validated HTTP fetching. On supported System WebView versions (<code>PROXY_OVERRIDE</code>), HTTPS/WSS WebView traffic routes through a session-scoped loopback <code>CONNECT</code> proxy (<code>127.0.0.1</code>) that resolves DNS once, rejects private/mixed responses, and connects directly to the validated IP while preserving end-to-end TLS certificate validation. On legacy System WebViews without <code>PROXY_OVERRIDE</code>, HTTPS Quarantine fails closed (disabled) and offers external browser handoff instead of falling back to unpinned connections. Optional viewing of <strong>HTTP-only</strong> websites requires explicit user consent and displays prominent unencrypted-transport warnings (cleartext HTTP is never encrypted). It is a hardened isolated viewer&mdash;not an airgapped VM or separate Android UID.</li>
+      <li><strong>Dynamic Analysis (Optional, Explicit Consent):</strong> If you tap &ldquo;Dynamic Deep Scan&rdquo; for an in-depth behavioral verdict, a sandboxed observer initiates an on-device network request directly to the destination URL. The destination server will receive a direct HTTP request from your device and can observe your IP address and standard request metadata. LinkGuard validates the destination against internal/private IP ranges (SSRF defense) and DNS rebinding before connecting.</li>
+      <li><strong>Transmission to GMK Studios:</strong> LinkGuard <strong>never</strong> uploads scanned URLs, query parameters, or scan results to GMK Studios or any remote threat server.</li>
+    </ul>
+
+    <h3>B. Local Scan History</h3>
+    <ul>
+      <li><strong>Storage:</strong> If enabled, LinkGuard stores recent scan history strictly in private on-device application storage (<code>SharedPreferences</code>), encrypted at rest with Android Keystore-backed AES-256-GCM (StrongBox or TEE hardware-backed protection where supported and verified via <code>KeyInfo</code>).</li>
+      <li><strong>Redaction of Sensitive Tokens:</strong> LinkGuard automatically redacts sensitive credentials and parameters (such as userinfo, <code>token</code>, <code>password</code>, <code>key</code>, <code>session</code>, <code>auth</code>, <code>code</code>, matrix <code>;jsessionid=</code>, emails, and Bearer tokens) before storing or exporting history entries, including free-text reason fields.</li>
+      <li><strong>Retention &amp; Deletion:</strong> You have complete control over your history. You can clear individual items or wipe your entire history at any time from the app's History tab.</li>
+      <li><strong>Backup Exclusion:</strong> In compliance with Android 12+ Data Extraction Rules and legacy Auto Backup policies, LinkGuard explicitly excludes <code>gmk_linkguard.xml</code>, <code>app_webview_quarantine</code>, and <code>app_webview</code> from both <code>&lt;cloud-backup&gt;</code> / Auto Backup and <code>&lt;device-transfer&gt;</code>.</li>
+    </ul>
+
+    <h2>3. Device Permissions and Why We Request Them</h2>
+    <p>LinkGuard requests only the minimum set of permissions necessary to function:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Status</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>android.permission.CAMERA</code></td>
+          <td><strong>Optional</strong></td>
+          <td>Used exclusively when you actively open the <strong>QR Code Scanner</strong> feature. Live camera frames are processed strictly in RAM. For screenshot QR import via Android System Photo Picker, only the single selected image is copied transiently to private cache for local decoding and deleted immediately afterwards. <strong>No photos, videos, or image streams are uploaded.</strong></td>
+        </tr>
+        <tr>
+          <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+          <td><strong>Standard</strong></td>
+          <td>Checks basic connectivity state before optional pull-only threat-feed sync or Quarantine navigation.</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.INTERNET</code></td>
+          <td><strong>Standard</strong></td>
+          <td>Required for:<br>1. Loading links inside LinkGuard's <strong>Protected Quarantine Viewer</strong> (isolated web view).<br>2. Optional user-triggered <strong>Dynamic Deep Scans</strong> to observe server behavior.<br>3. Bounded (<code>0.8s</code>), IP-pinned redirect unmasking for known URL shorteners.<br>4. Optional pull-only HTTPS signed threat-feed sync from GitHub Pages (<code>https://gmkstudiosdev.github.io/linkguard/threat_feed.signed.json</code>).</td>
+        </tr>
+        <tr>
+          <td><strong>Default Browser Role</strong> (<code>ROLE_BROWSER</code>)</td>
+          <td><strong>Optional</strong></td>
+          <td>Allows LinkGuard to act as an ambient protective shield, intercepting <code>http://</code> and <code>https://</code> link clicks from other apps (WhatsApp, SMS, Email) to verify their safety before handing them off to your preferred external web browser.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Web Navigation, Network Inspection, and External Browsers</h2>
+    <ul>
+      <li><strong>Safe Destinations (<code>ALLOW</code>):</strong> When a URL is verified authentic and safe, LinkGuard hands the navigation off to your designated external web browser (such as Google Chrome, Mozilla Firefox, or Brave). Once opened, your browsing session is governed by that external browser's privacy policy and the target website's privacy practices.</li>
+      <li><strong>Dynamic Deep Scan (Optional, User-Initiated):</strong> Makes a direct network connection from your device to the target server to inspect HTTP status codes and redirection chains. The destination web server receives your device's IP address and standard browser request headers (such as <code>User-Agent</code> and <code>Accept</code>). No scanning data or query strings are sent to GMK Studios.</li>
+      <li><strong>Protected Quarantine (<code>ISOLATE</code> / <code>DANGEROUS</code>):</strong>
+        <ul>
+          <li>Navigation connects directly from your device to the destination server. The target website operator receives your IP address and standard HTTP request headers, and can observe normal page interactions.</li>
+          <li><strong>Third-Party Tracking Cookies Disabled:</strong> Third-party cookies are strictly disabled in the quarantine environment to prevent cross-site tracking.</li>
+          <li><strong>Isolated Session Profile:</strong> First-party cookies and web storage are isolated to the quarantine process to permit modern site rendering, and are purged upon normal session termination. Note that abrupt operating system process termination or sudden device restart may affect cleanup routines.</li>
+          <li><strong>Hardware &amp; Resource Cutoff:</strong> File access, content providers, form autofill, camera, microphone, GPS, and password managers are strictly disabled.</li>
+          <li><strong>SSRF Boundary:</strong> Requests to private network addresses (RFC 1918, loopback, link-local) and DNS rebinding attacks are blocked.</li>
+          <li><strong>HTTP-Only Viewing Caveat:</strong> Optional viewing of HTTP-only sites inside Quarantine requires explicit user consent and displays unencrypted-transport warnings; cleartext HTTP is never encrypted.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>5. Third-Party Services and Analytics</h2>
+    <p>LinkGuard does <strong>not</strong> integrate third-party analytics libraries (such as Google Analytics for Firebase, AppsFlyer, Mixpanel, or Facebook SDK), crash loggers that upload user data, or advertising ad networks.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>LinkGuard does not collect any personal information from anyone, including children under the age of 13. The application is safe for general audiences.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>If we update our privacy practices or introduce new features, we will update this document and the &ldquo;Last Updated&rdquo; date at the top. The current policy is always accessible within the LinkGuard application under <strong>Settings &rarr; Privacy Policy</strong> and in our public repository.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have questions, concerns, or feedback regarding this Privacy Policy or LinkGuard's privacy practices, please contact us at:</p>
+    <ul>
+      <li><strong>Publisher:</strong> GMK Studios Support</li>
+      <li><strong>Email:</strong> <a href="mailto:privacy@gmkstudios.in">privacy@gmkstudios.in</a></li>
+      <li><strong>Developer Portal:</strong> <a href="https://gmkstudios.in" target="_blank" rel="noopener">https://gmkstudios.in</a></li>
+      <li><strong>Public Policy Site:</strong> <a href="https://github.com/gmkstudiosdev/linkguard" target="_blank" rel="noopener">https://github.com/gmkstudiosdev/linkguard</a></li>
+    </ul>
+
+    <footer>
+      &copy; 2026 GMK Studios. All rights reserved. LinkGuard and APEX Threat Brain are trademarks of GMK Studios.
+    </footer>
+  </div>
+</body>
+</html>
